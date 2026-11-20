@@ -94405,7 +94405,7 @@
           "label": "ElmesiaDefault_special_823",
           "kind": "special",
           "name": "Gaia Crusher",
-          "description_max_level": "Unleashes an all-target earth magic attack for <color=#2BE41D>150%</color> normal damage\nDecreases all targets' magic attack resistance by <color=#2BE41D>15%</color> (Turns: 1)\nIncreases weakness strike of <color=#FFFF00>Determination to Prosper</color> Force characters including rearguard until the end of battle by <color=#2BE41D>5%</color> (Unlimited)\nUse 200% of secret skill gauge to change to EX Soul of Combos: Weakness Strike effect amount x2",
+          "description_max_level": "Unleashes an all-target earth magic attack for <color=#2BE41D>150%</color> normal damage\nDecreases all targets' magic attack resistance by <color=#2BE41D>-15%</color> (Turns: 1)\nIncreases weakness strike of <color=#FFFF00>Determination to Prosper</color> Force characters including rearguard until the end of battle by <color=#2BE41D>5%</color> (Unlimited)\nUse 200% of secret skill gauge to change to EX Soul of Combos: Weakness Strike effect amount x2",
           "icon_path": "Image/Character/PC/ElmesiaDefault/5/ElmesiaDefault_5_CharaCard",
           "cost": null,
           "battle_attack_effects": [
@@ -94435,10 +94435,10 @@
               "target_type": 1,
               "parameter_type": 402,
               "value_type": 1,
-              "buff_type": 1,
-              "base_effect_value": 1500,
+              "buff_type": 2,
+              "base_effect_value": -1500,
               "level_add_effect_value": 0,
-              "effect_value": 1500
+              "effect_value": -1500
             }
           ],
           "battle_condition_effects": [],
@@ -133817,7 +133817,7 @@
       "tactics_type": "Speed",
       "master_strategy_type_group_label": "Speed",
       "master_character_tactics_type": "ExtremeAttack",
-      "master_pc_level_group_id": 1562,
+      "master_pc_level_group_id": 51562,
       "master_statusboard_id": 1700001562,
       "master_enhanced_statusboard_id": 190000200000071,
       "character_role": "Attacker",
@@ -134219,7 +134219,7 @@
             }
           ],
           "skill_level_group_id": null,
-          "unlock": "Awaken 5/5",
+          "unlock": "Awaken 0/5",
           "skill_filter_groups": [
             {
               "master_skill_filter_group_id": 21500000000132,
@@ -135349,7 +135349,7 @@
       "tactics_type": "Speed",
       "master_strategy_type_group_label": "Speed",
       "master_character_tactics_type": "ExtremeAttack",
-      "master_pc_level_group_id": 1562,
+      "master_pc_level_group_id": 51562,
       "master_statusboard_id": 1700001562,
       "master_enhanced_statusboard_id": 190000200000071,
       "character_role": "Attacker",
@@ -135758,7 +135758,7 @@
           "battle_card_effects": [],
           "battle_system_effects": [],
           "skill_level_group_id": null,
-          "unlock": "Awaken 5/5",
+          "unlock": "Awaken 0/5",
           "skill_filter_groups": [
             {
               "master_skill_filter_group_id": 21500000000001,
@@ -193214,9 +193214,9 @@
   },
   "meta": {
     "character_count": 460,
-    "base_dir": "/tmp/wiki_gl_b4cn_yym",
+    "base_dir": "/tmp/wiki_gl_23a729zi",
     "text_asset_dirs": [
-      "/tmp/wiki_gl_b4cn_yym/TextAsset"
+      "/tmp/wiki_gl_23a729zi/TextAsset"
     ],
     "asset_bundle_dir": null,
     "dump_cs_path": "/home/runner/work/gameless-wiki-update/gameless-wiki-update/dump.cs"
