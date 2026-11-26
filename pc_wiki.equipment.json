@@ -2210,6 +2210,23 @@
     "effect2": null
   },
   {
+    "id": 1111160046,
+    "type": "weapon",
+    "name": "Ruthless Ebony Demon's Claws",
+    "rarity": 10,
+    "base_rarity": 3,
+    "weapon_type": "Fist",
+    "image": "/Image/Equip/Weapon/160046/Weapon_160046_WeaponM.png",
+    "max_level": 100,
+    "max_atk": 1368,
+    "max_def": 0,
+    "max_hp": 0,
+    "level_group_id": 43,
+    "release_label": "202612_event_pirates_start",
+    "effect1": "When equipped by Diablo, the Ruthless Ebony Demon, increases ATK by <color=#2BE41D>20</color>%",
+    "effect2": null
+  },
+  {
     "id": 1111161002,
     "type": "weapon",
     "name": "Fist of Valor",
@@ -4587,6 +4604,23 @@
     "level_group_id": 53,
     "release_label": "202611_event_octagram_ultimate_trial_start",
     "effect1": "When equipped by Daggrull, the Mountain-Fisted Demon Lord, increases DEF by <color=#2BE41D>20</color>%",
+    "effect2": null
+  },
+  {
+    "id": 1121310123,
+    "type": "armor",
+    "name": "Ruthless Ebony Demon's Outfit",
+    "rarity": 10,
+    "base_rarity": 3,
+    "weapon_type": null,
+    "image": "/Image/Equip/Armor/310123/Armor_310123_ArmorM.png",
+    "max_level": 100,
+    "max_atk": 0,
+    "max_def": 2718,
+    "max_hp": 0,
+    "level_group_id": 53,
+    "release_label": "202612_event_pirates_start",
+    "effect1": "When equipped by Diablo, the Ruthless Ebony Demon, increases DEF by <color=#2BE41D>20</color>%",
     "effect2": null
   },
   {

@@ -221588,6 +221588,59 @@
           "rare_levelup_item_group_id": 1042
         }
       ]
+    },
+    {
+      "heartprint_id": 2500098,
+      "still_type": "rare",
+      "master_still_rare_id": 210000001000053,
+      "tab_type": 132,
+      "order": 980,
+      "picture_path": "Image/SkillStill/2500098/skill_still_2500098_{0}",
+      "release_label": "202612_event_pirates_start",
+      "title": "The Pirate Crew Sets Sail!",
+      "skill_description": "Increases Bound by Glory Force characters' Aegis Power by <color=#2BE41D>20%</color> (Turns: 1)",
+      "display_character_id": 210000002000043,
+      "effect_type": 6,
+      "rare_level_group_id": 1046,
+      "unlock_conditions": [
+        {
+          "type": 6,
+          "target_count": 2,
+          "quest_id": null,
+          "quest_name": null,
+          "target_season": null,
+          "required_still_id": null,
+          "required_still_title": null,
+          "required_still_season": null
+        }
+      ],
+      "facility_source": null,
+      "arena_rank_source": null,
+      "event_source": {
+        "quest_name": "Here Comes the Captain",
+        "event_id": 10000000112160,
+        "is_missable": true
+      },
+      "rare_levels": [
+        {
+          "level": 1,
+          "active_skill_label": "StillSkill_group_1046_event_pirates_start_01",
+          "skill_description": "Increases Bound by Glory Force characters' Aegis Power by <color=#2BE41D>10%</color> (Turns: 1)",
+          "rare_levelup_item_group_id": 1041
+        },
+        {
+          "level": 2,
+          "active_skill_label": "StillSkill_group_1046_event_pirates_start_02",
+          "skill_description": "Increases Bound by Glory Force characters' Aegis Power by <color=#2BE41D>15%</color> (Turns: 1)",
+          "rare_levelup_item_group_id": 1042
+        },
+        {
+          "level": 3,
+          "active_skill_label": "StillSkill_group_1046_event_pirates_start_03",
+          "skill_description": "Increases Bound by Glory Force characters' Aegis Power by <color=#2BE41D>20%</color> (Turns: 1)",
+          "rare_levelup_item_group_id": 1042
+        }
+      ]
     }
   ]
 }
