@@ -641,5 +641,13 @@
     "battle3": "Divine Wisdom Demon Lord",
     "battle4": "Wayward Demon Lord",
     "battle5": "Bloodlit Demon Lord"
+  },
+  {
+    "id": "boundbyglory",
+    "name": "Bound by Glory",
+    "protector": "Azure Corsair Maid",
+    "battle1": "Blade of the Yellow Realm",
+    "battle2": "Ruthless Ebony Demon",
+    "mini1": "Seafaring Green Demon"
   }
 ]
