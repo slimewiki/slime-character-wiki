@@ -153409,6 +153409,451 @@
       ]
     },
     {
+      "master_pc_id": 160708,
+      "name": "Esprit",
+      "affiliation_name": "Partner in Plunder",
+      "rarity": 6,
+      "element": "EnhancedWater",
+      "attack_type": "Physical",
+      "weapon_type": "Sword",
+      "tactics_type": "Speed",
+      "master_strategy_type_group_label": "Speed",
+      "master_character_tactics_type": "ExtremeAttack",
+      "master_pc_level_group_id": 1612,
+      "master_statusboard_id": 1700001612,
+      "master_enhanced_statusboard_id": 190000200000081,
+      "character_role": "Attacker",
+      "ultimate_type": "Attack",
+      "stats": {
+        "hp": 1067,
+        "attack": 669,
+        "defense": 571,
+        "existence": 2307
+      },
+      "images": {
+        "icon": "Image/Character/PC/EspritPirate/7/EspritPirate_7_CharaPartyM",
+        "full": "Image/Character/PC/EspritPirate/7/EspritPirate_7_CharaInfo"
+      },
+      "forces": [
+        {
+          "label": "event_24",
+          "name": "Bound by Glory",
+          "group": "event",
+          "icon_path": "Image/IcCategory/event/category_140000000000056"
+        },
+        {
+          "label": "event_9",
+          "name": "Warrior's Mind",
+          "group": "event",
+          "icon_path": "Image/IcCategory/event/category_140000000000039"
+        },
+        {
+          "label": "tribe_7",
+          "name": "Wielder of Magic",
+          "group": "ability",
+          "icon_path": "Image/IcCategory/ability/category_140000000000016"
+        },
+        {
+          "label": "ablity_8",
+          "name": "Hyper Heart",
+          "group": "ability",
+          "icon_path": "Image/IcCategory/ability/category_140000000000042"
+        },
+        {
+          "label": "event_8",
+          "name": "World of Fantasy",
+          "group": "event",
+          "icon_path": "Image/IcCategory/event/category_140000000000038"
+        }
+      ],
+      "skills": [
+        {
+          "slot": "special_skill",
+          "label": "EspritPirate_special_22",
+          "kind": "special",
+          "name": "Counter Blast",
+          "description_max_level": "Unleashes an all-target water physical attack for <color=#2BE41D>475%</color> normal damage\n\nUse 200% of secret skill gauge to change to Ultimate Soul of Combos: Damage x2.5, Massively increases damage to weak attributes",
+          "icon_path": "Image/Character/PC/EspritPirate/7/EspritPirate_7_CharaCard",
+          "cost": null,
+          "battle_attack_effects": [
+            {
+              "target_type": 1,
+              "attack_type": "Physical",
+              "element_type": "EnhancedWater",
+              "attack_calc_type": 0,
+              "attack_base_type": 0,
+              "attack_base_value": 0,
+              "base_effect_value": 27000,
+              "level_add_effect_value": 20500,
+              "effect_value": 47500
+            }
+          ],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": 7002,
+          "special_skill_type": "Attack"
+        },
+        {
+          "slot": "active_skill_1",
+          "label": "EspritPirate_buff_23",
+          "kind": "buff",
+          "name": "Kraken's Command",
+          "description_max_level": "Increases own Damage to Fire by <color=#2BE41D>150%</color> (Turns: 2)\nIncreases Aegis Power for all allies including rearguard by <color=#2BE41D>150%</color> (Turns: 2)",
+          "icon_path": "Image/Skill/072/15/{1}/IcSkill_072_15_{1}_{0}",
+          "cost": 80,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 3,
+              "parameter_type": 319,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 14000,
+              "level_add_effect_value": 1000,
+              "effect_value": 15000
+            },
+            {
+              "target_type": 5,
+              "parameter_type": 1311,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 15000,
+              "level_add_effect_value": 0,
+              "effect_value": 15000
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": 25,
+          "skill_change_type": "Attack Changing",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000257,
+              "category_name": "DamageUP",
+              "sub_category_label": "Aegis Power UP",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "FriendSideAll",
+              "target_team": "ally",
+              "target_scope": "all"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000297,
+              "category_name": "DamageUP",
+              "sub_category_label": "Damage Potency to Fire UP",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "Self",
+              "target_team": "self",
+              "target_scope": "self"
+            }
+          ]
+        },
+        {
+          "slot": "active_skill_2",
+          "label": "EspritPirate_buff_24",
+          "kind": "buff",
+          "name": "Magical Marine Cannon",
+          "description_max_level": "Increases Soul of Combos damage by <color=#2BE41D>140%</color> (Turns: 2)\nIncreases ATK for all allies including rearguard by <color=#2BE41D>110%</color> (Turns: 2)",
+          "icon_path": "Image/Skill/009/01/{1}/IcSkill_009_01_{1}_{0}",
+          "cost": 90,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 3,
+              "parameter_type": 1,
+              "value_type": 0,
+              "buff_type": 1,
+              "base_effect_value": 10000,
+              "level_add_effect_value": 1000,
+              "effect_value": 11000
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [
+            {
+              "card_target_type": 4,
+              "card_effect_type": 0,
+              "base_effect_value": 14000,
+              "level_add_effect_value": 0,
+              "effect_value": 14000,
+              "base_effect_max_value": 14000,
+              "level_add_effect_max_value": 0,
+              "effect_max_value": 14000
+            }
+          ],
+          "battle_system_effects": [],
+          "skill_level_group_id": 25,
+          "skill_change_type": "Magic Changing",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000001,
+              "category_name": "DamageUP",
+              "sub_category_label": "ATK UP",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "FriendSideAll",
+              "target_team": "ally",
+              "target_scope": "all"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000086,
+              "category_name": "DamageUP",
+              "sub_category_label": "Soul of Combos Damage UP",
+              "effect_family": "card",
+              "raw_effect_polarity": "buff"
+            }
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "slot": "arousal_trait",
+          "label": "EspritPirate_debuff_50",
+          "kind": "debuff",
+          "name": "Charge - Protection DOWN Initial Conditions",
+          "description_max_level": "When you use souls while the enemy has a protection gauge with 120% or higher, the enemy is afflicted with a protection seal (Turns: 1; Uses by this character per battle: 1)",
+          "icon_path": "Image/ArenaPassiveSkill/031/02/1/IcArenaPassiveSkill_031_02_1",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [
+            {
+              "system_effect_type": 23,
+              "normal_card_type": 5,
+              "base_effect_value": 0,
+              "level_add_effect_value": 0,
+              "effect_value": 0,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000
+            }
+          ],
+          "skill_level_group_id": null,
+          "unlock": "Initial Conditions",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000131,
+              "category_name": "AbnormalCondition",
+              "sub_category_label": "Protection Seal",
+              "effect_family": "system"
+            }
+          ]
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "EspritPirate_passive_30",
+          "kind": "passive",
+          "name": "Troop - Secret Skill UP",
+          "description_max_level": "When your troop contains 3 or more battle characters, increases own Secret Skill Gauge by 10% every 2 turns (available in support formation)",
+          "icon_path": "Image/PassiveSkill/041/13/1/IcPassiveSkill_041_13_1",
+          "cost": null,
+          "battle_attack_effects": [
+            {
+              "target_type": 5,
+              "attack_type": "SpecialPoint",
+              "element_type": "EnhancedWater",
+              "attack_calc_type": 2,
+              "attack_base_type": 0,
+              "attack_base_value": 0,
+              "base_effect_value": 1000,
+              "level_add_effect_value": 0,
+              "effect_value": 1000
+            }
+          ],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 1/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000164,
+              "category_name": "GageUP",
+              "sub_category_label": "Secret Skill Gauge UP",
+              "effect_family": "attack",
+              "target_type_name": "Self",
+              "target_team": "self",
+              "target_scope": "self"
+            }
+          ]
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "EspritPirate_debuff_51",
+          "kind": "debuff",
+          "name": "Charge - Protection DOWN",
+          "description_max_level": "When you use souls while the enemy has a protection gauge with 100% or higher, the enemy is afflicted with a protection seal (Turns: 1; Uses by this character per battle: 1)",
+          "icon_path": "Image/ArenaPassiveSkill/031/02/2/IcArenaPassiveSkill_031_02_2",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [
+            {
+              "system_effect_type": 23,
+              "normal_card_type": 5,
+              "base_effect_value": 0,
+              "level_add_effect_value": 0,
+              "effect_value": 0,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000
+            }
+          ],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 2/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000131,
+              "category_name": "AbnormalCondition",
+              "sub_category_label": "Protection Seal",
+              "effect_family": "system"
+            }
+          ]
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "EspritPirate_passive_31",
+          "kind": "passive",
+          "name": "Troop - Secret Skill UP",
+          "description_max_level": "When your troop contains 3 or more battle characters, increases own Secret Skill Gauge by 15% every 2 turns (available in support formation)",
+          "icon_path": "Image/PassiveSkill/041/13/2/IcPassiveSkill_041_13_2",
+          "cost": null,
+          "battle_attack_effects": [
+            {
+              "target_type": 5,
+              "attack_type": "SpecialPoint",
+              "element_type": "EnhancedWater",
+              "attack_calc_type": 2,
+              "attack_base_type": 0,
+              "attack_base_value": 0,
+              "base_effect_value": 1500,
+              "level_add_effect_value": 0,
+              "effect_value": 1500
+            }
+          ],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 3/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000164,
+              "category_name": "GageUP",
+              "sub_category_label": "Secret Skill Gauge UP",
+              "effect_family": "attack",
+              "target_type_name": "Self",
+              "target_team": "self",
+              "target_scope": "self"
+            }
+          ]
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "EspritPirate_passive_32",
+          "kind": "passive",
+          "name": "Troop - Protection UP",
+          "description_max_level": "When your troop contains 3 or more battle characters, increases protection gauge by 5 every 2 turns (available in support formation)",
+          "icon_path": "Image/PassiveSkill/041/14/1/IcPassiveSkill_041_14_1",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [
+            {
+              "system_effect_type": 24,
+              "normal_card_type": 5,
+              "base_effect_value": 5,
+              "level_add_effect_value": 0,
+              "effect_value": 5,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000
+            }
+          ],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 4/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000134,
+              "category_name": "GageUP",
+              "sub_category_label": "Protection Gauge UP",
+              "effect_family": "system"
+            }
+          ]
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "EspritPirate_passive_33",
+          "kind": "passive",
+          "name": "Troop - Protection UP",
+          "description_max_level": "When your troop contains 3 or more battle characters, increases protection gauge by 7 every 2 turns (available in support formation)",
+          "icon_path": "Image/PassiveSkill/041/14/2/IcPassiveSkill_041_14_2",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [
+            {
+              "system_effect_type": 24,
+              "normal_card_type": 5,
+              "base_effect_value": 7,
+              "level_add_effect_value": 0,
+              "effect_value": 7,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000
+            }
+          ],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 5/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000134,
+              "category_name": "GageUP",
+              "sub_category_label": "Protection Gauge UP",
+              "effect_family": "system"
+            }
+          ]
+        }
+      ],
+      "ex_abilities": [
+        {
+          "name": "Individual Mercy",
+          "description": "Increases own following status when Rimuru Tempest is assigned to a battle slot.",
+          "effects": [
+            "<color=#2BE41D>Increases Aegis Power by 12% </color>"
+          ]
+        },
+        {
+          "name": "Physical Mercy",
+          "description": "Increases own following status in accordance with the number of physical attack characters assigned to battle slots.",
+          "effects": [
+            "<color=#2BE41D>Increases HP by 396</color>",
+            "<color=#2BE41D>Increases ATK by 200</color>",
+            "<color=#2BE41D>Increases DEF by 116</color>"
+          ]
+        }
+      ],
+      "release_date": "2026/12/03",
+      "facilities": [
+        "Orchard +30%",
+        "Honey Café +10%"
+      ]
+    },
+    {
       "master_pc_id": 250001,
       "name": "Orc Disaster",
       "affiliation_name": "Starved",
@@ -194987,10 +195432,10 @@
     }
   },
   "meta": {
-    "character_count": 464,
-    "base_dir": "/tmp/wiki_gl_qjf3t9hn",
+    "character_count": 465,
+    "base_dir": "/tmp/wiki_gl_9cqlm6ja",
     "text_asset_dirs": [
-      "/tmp/wiki_gl_qjf3t9hn/TextAsset"
+      "/tmp/wiki_gl_9cqlm6ja/TextAsset"
     ],
     "asset_bundle_dir": null,
     "dump_cs_path": "/home/runner/work/gameless-wiki-update/gameless-wiki-update/dump.cs"
