@@ -217678,7 +217678,7 @@
       "picture_path": "Image/SkillStill/2103601/skill_still_2103601_{0}",
       "release_label": "202604_kokoronoe_boost_mission_start",
       "title": "The Unleashed Storm Dragon",
-      "skill_description": "Gives all allies Secret Skill Vitalization: Increases secret skill gauge by <color=#2BE41D>30%</color> up to 1 time when the enemy's turn ends",
+      "skill_description": "Gives Secret Skill Vitalization to all allies including rearguard : Increases secret skill gauge by <color=#2BE41D>30%</color> up to 1 time when the enemy's turn ends",
       "display_character_id": 210000002000002,
       "effect_type": 4,
       "rare_level_group_id": 1018,
@@ -217731,19 +217731,19 @@
         {
           "level": 1,
           "active_skill_label": "StillSkill_group_1018_kokoronoe_boost_mission_start_01",
-          "skill_description": "Gives all allies Secret Skill Vitalization: Increases secret skill gauge by <color=#2BE41D>10%</color> up to 1 time when the enemy's turn ends",
+          "skill_description": "Gives Secret Skill Vitalization to all allies including rearguard : Increases secret skill gauge by <color=#2BE41D>10%</color> up to 1 time when the enemy's turn ends",
           "rare_levelup_item_group_id": 1073
         },
         {
           "level": 2,
           "active_skill_label": "StillSkill_group_1018_kokoronoe_boost_mission_start_02",
-          "skill_description": "Gives all allies Secret Skill Vitalization: Increases secret skill gauge by <color=#2BE41D>20%</color> up to 1 time when the enemy's turn ends",
+          "skill_description": "Gives Secret Skill Vitalization to all allies including rearguard : Increases secret skill gauge by <color=#2BE41D>20%</color> up to 1 time when the enemy's turn ends",
           "rare_levelup_item_group_id": 1082
         },
         {
           "level": 3,
           "active_skill_label": "StillSkill_group_1018_kokoronoe_boost_mission_start_03",
-          "skill_description": "Gives all allies Secret Skill Vitalization: Increases secret skill gauge by <color=#2BE41D>30%</color> up to 1 time when the enemy's turn ends",
+          "skill_description": "Gives Secret Skill Vitalization to all allies including rearguard : Increases secret skill gauge by <color=#2BE41D>30%</color> up to 1 time when the enemy's turn ends",
           "rare_levelup_item_group_id": 1082
         }
       ]

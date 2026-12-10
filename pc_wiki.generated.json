@@ -153854,6 +153854,508 @@
       ]
     },
     {
+      "master_pc_id": 160709,
+      "name": "Carrera",
+      "affiliation_name": "Brazen Buccaneer",
+      "rarity": 6,
+      "element": "EnhancedAir",
+      "attack_type": "Physical",
+      "weapon_type": "Hammer",
+      "tactics_type": "Speed",
+      "master_strategy_type_group_label": "Speed",
+      "master_character_tactics_type": "ExtremeAttack",
+      "master_pc_level_group_id": 1612,
+      "master_statusboard_id": 1700001612,
+      "master_enhanced_statusboard_id": 190000200000081,
+      "character_role": "Attacker",
+      "ultimate_type": "Support",
+      "stats": {
+        "hp": 1140,
+        "attack": 649,
+        "defense": 582,
+        "existence": 2371
+      },
+      "images": {
+        "icon": "Image/Character/PC/JauneNamedPirate/7/JauneNamedPirate_7_CharaPartyM",
+        "full": "Image/Character/PC/JauneNamedPirate/7/JauneNamedPirate_7_CharaInfo"
+      },
+      "forces": [
+        {
+          "label": "event_24",
+          "name": "Bound by Glory",
+          "group": "event",
+          "icon_path": "Image/IcCategory/event/category_140000000000056"
+        },
+        {
+          "label": "ablity_3",
+          "name": "Stern of Spirit",
+          "group": "ability",
+          "icon_path": "Image/IcCategory/ability/category_140000000000020"
+        },
+        {
+          "label": "ablity_2",
+          "name": "Commander",
+          "group": "ability",
+          "icon_path": "Image/IcCategory/ability/category_140000000000019"
+        },
+        {
+          "label": "event_9",
+          "name": "Warrior's Mind",
+          "group": "event",
+          "icon_path": "Image/IcCategory/event/category_140000000000039"
+        },
+        {
+          "label": "tribe_3",
+          "name": "Primal Demon",
+          "group": "tribe",
+          "icon_path": "Image/IcCategory/tribe/category_140000000000012"
+        }
+      ],
+      "skills": [
+        {
+          "slot": "special_skill",
+          "label": "JauneNamedPirate_special_22",
+          "kind": "special",
+          "name": "Buster Bringer",
+          "description_max_level": "Unleashes an all-target space physical attack for <color=#2BE41D>160%</color> normal damage\nIncreases weakness strike of <color=#FFFF00>Bound by Glory</color> Force characters including rearguard until the end of battle by <color=#2BE41D>115</color> + <color=#2BE41D>10%</color> (Unlimited)\nUse 200% of secret skill gauge to change to Ultimate Soul of Combos: Weakness Strike effect amount x2; Additional Effect: Increases Aegis Power by <color=#2BE41D>0%</color>",
+          "icon_path": "Image/Character/PC/JauneNamedPirate/7/JauneNamedPirate_7_CharaCard",
+          "cost": null,
+          "battle_attack_effects": [
+            {
+              "target_type": 1,
+              "attack_type": "Physical",
+              "element_type": "EnhancedAir",
+              "attack_calc_type": 0,
+              "attack_base_type": 0,
+              "attack_base_value": 0,
+              "base_effect_value": 16000,
+              "level_add_effect_value": 0,
+              "effect_value": 16000
+            }
+          ],
+          "battle_buff_effects": [
+            {
+              "target_type": 4,
+              "parameter_type": 1400,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 6000,
+              "level_add_effect_value": 5500,
+              "effect_value": 11500
+            },
+            {
+              "target_type": 4,
+              "parameter_type": 1400,
+              "value_type": 7,
+              "buff_type": 1,
+              "base_effect_value": 1000,
+              "level_add_effect_value": 0,
+              "effect_value": 1000
+            },
+            {
+              "target_type": 4,
+              "parameter_type": 319,
+              "value_type": 6,
+              "buff_type": 1,
+              "base_effect_value": 0,
+              "level_add_effect_value": 0,
+              "effect_value": 0
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": 7004,
+          "special_skill_type": "Support",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000029,
+              "category_name": "DamageUP",
+              "sub_category_label": "Weakness Strike UP",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "FriendSideAllWithDeck",
+              "target_team": "ally",
+              "target_scope": "all"
+            }
+          ]
+        },
+        {
+          "slot": "active_skill_1",
+          "label": "JauneNamedPirate_buff_23",
+          "kind": "buff",
+          "name": "Heroes of the Raging Storm",
+          "description_max_level": "Increases all Soul of Skills gauges' increase by <color=#2BE41D>50%</color> (Turns: 2)\nIncreases Soul of Skills' skill point increase by <color=#2BE41D>100%</color> (Turns: 2)\nSets Soul of Combos' gauge increase to the same amount as Soul of Skills', with gauge-altering effects applied (Turns: 2)",
+          "icon_path": "L10NAssets/En/Image/Skill/041/07/{1}/IcSkill_041_07_{1}_{0}",
+          "cost": 0,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [],
+          "battle_card_effects": [
+            {
+              "card_target_type": 0,
+              "card_effect_type": 4,
+              "base_effect_value": 9000,
+              "level_add_effect_value": 1000,
+              "effect_value": 10000,
+              "base_effect_max_value": 9000,
+              "level_add_effect_max_value": 0,
+              "effect_max_value": 9000
+            },
+            {
+              "card_target_type": 0,
+              "card_effect_type": 1,
+              "base_effect_value": 5000,
+              "level_add_effect_value": 0,
+              "effect_value": 5000,
+              "base_effect_max_value": 5000,
+              "level_add_effect_max_value": 0,
+              "effect_max_value": 5000
+            },
+            {
+              "card_target_type": 4,
+              "card_effect_type": 13,
+              "base_effect_value": 10000,
+              "level_add_effect_value": 0,
+              "effect_value": 10000,
+              "base_effect_max_value": 10000,
+              "level_add_effect_max_value": 0,
+              "effect_max_value": 10000
+            }
+          ],
+          "battle_system_effects": [],
+          "skill_level_group_id": 35,
+          "skill_change_type": "Magic Changing",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000089,
+              "category_name": "GageUP",
+              "sub_category_label": "[Skills] All Gauges Increase UP",
+              "effect_family": "card",
+              "raw_effect_polarity": "buff"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000093,
+              "category_name": "GageUP",
+              "sub_category_label": "[Skills] Skill Point Increase UP",
+              "effect_family": "card",
+              "raw_effect_polarity": "buff"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000261,
+              "category_name": "Special",
+              "sub_category_label": "Soul of Combos<br>Gauge Active",
+              "effect_family": "card",
+              "raw_effect_polarity": "buff"
+            }
+          ]
+        },
+        {
+          "slot": "active_skill_2",
+          "label": "JauneNamedPirate_buff_24",
+          "kind": "buff",
+          "name": "Destructive Debris",
+          "description_max_level": "Increases Aegis rate and Super Aegis Rate for all allies including rearguard by <color=#2BE41D>100%</color> (Turns: 3)\nDecreases all targets' Aegis Resistance by <color=#2BE41D>-110%</color> (Turns: 3)",
+          "icon_path": "Image/Skill/097/03/{1}/IcSkill_097_03_{1}_{0}",
+          "cost": 90,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 1,
+              "parameter_type": 420,
+              "value_type": 1,
+              "buff_type": 2,
+              "base_effect_value": -10000,
+              "level_add_effect_value": -1000,
+              "effect_value": -11000
+            },
+            {
+              "target_type": 3,
+              "parameter_type": 1814,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 10000,
+              "level_add_effect_value": 0,
+              "effect_value": 10000
+            },
+            {
+              "target_type": 3,
+              "parameter_type": 111,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 10000,
+              "level_add_effect_value": 0,
+              "effect_value": 10000
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": 24,
+          "skill_change_type": "Attack Changing",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000256,
+              "category_name": "DamageUP",
+              "sub_category_label": "Aegis Rate UP",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "FriendSideAll",
+              "target_team": "ally",
+              "target_scope": "all"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000258,
+              "category_name": "DamageUP",
+              "sub_category_label": "Aegis<br>Resistance DOWN",
+              "effect_family": "buff",
+              "raw_effect_polarity": "debuff",
+              "target_type_name": "RivalSideAll",
+              "target_team": "enemy",
+              "target_scope": "all"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000294,
+              "category_name": "DamageUP",
+              "sub_category_label": "Super Aegis Rate UP",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "FriendSideAll",
+              "target_team": "ally",
+              "target_scope": "all"
+            }
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "slot": "arousal_trait",
+          "label": "JauneNamedPirate_debuff_50",
+          "kind": "debuff",
+          "name": "Switch - Skill Seal Initial Conditions",
+          "description_max_level": "When you switch this character to the vanguard and activate souls, all enemies' magic-changing battle skills are sealed (Turns: 1; Uses by this character per battle: 1)",
+          "icon_path": "L10NAssets/En/Image/ArenaPassiveSkill/031/29/1/IcArenaPassiveSkill_031_29_1",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [
+            {
+              "condition_effect_type": 24,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000,
+              "base_value1": 1000,
+              "base_value2": 1000,
+              "base_value3": 1000,
+              "level_add_value": 0,
+              "effect_value": 1000
+            }
+          ],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Initial Conditions"
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "JauneNamedPirate_passive_30",
+          "kind": "passive",
+          "name": "Soul Combo - ATK UP",
+          "description_max_level": "When you unleash a 6 combo attack with Soul of Skills, increases all allies' ATK by 3% for the next turn (available in support formation)",
+          "icon_path": "Image/PassiveSkill/001/01/1/IcPassiveSkill_001_01_1",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 3,
+              "parameter_type": 1,
+              "value_type": 0,
+              "buff_type": 1,
+              "base_effect_value": 300,
+              "level_add_effect_value": 0,
+              "effect_value": 300
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 1/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000001,
+              "category_name": "DamageUP",
+              "sub_category_label": "ATK UP",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "FriendSideAll",
+              "target_team": "ally",
+              "target_scope": "all"
+            }
+          ]
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "JauneNamedPirate_debuff_51",
+          "kind": "debuff",
+          "name": "Switch - Skill Seal",
+          "description_max_level": "When you switch this character to the vanguard and activate souls, all enemies' magic-changing battle skills are sealed (Turns: 1; Uses by this character per battle: 2)",
+          "icon_path": "L10NAssets/En/Image/ArenaPassiveSkill/031/29/2/IcArenaPassiveSkill_031_29_2",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [
+            {
+              "condition_effect_type": 24,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000,
+              "base_value1": 1000,
+              "base_value2": 1000,
+              "base_value3": 1000,
+              "level_add_value": 0,
+              "effect_value": 1000
+            }
+          ],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 2/5"
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "JauneNamedPirate_passive_31",
+          "kind": "passive",
+          "name": "Soul Combo - ATK UP",
+          "description_max_level": "When you unleash a 6 combo attack with Soul of Skills, increases all allies' ATK by 5% for the next turn (available in support formation)",
+          "icon_path": "Image/PassiveSkill/001/01/2/IcPassiveSkill_001_01_2",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 3,
+              "parameter_type": 1,
+              "value_type": 0,
+              "buff_type": 1,
+              "base_effect_value": 500,
+              "level_add_effect_value": 0,
+              "effect_value": 500
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 3/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000001,
+              "category_name": "DamageUP",
+              "sub_category_label": "ATK UP",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "FriendSideAll",
+              "target_team": "ally",
+              "target_scope": "all"
+            }
+          ]
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "JauneNamedPirate_passive_32",
+          "kind": "passive",
+          "name": "Troop - Skill UP",
+          "description_max_level": "When your troop contains 3 or more battle characters, increases skill points by 3 every 2 turns (available in support formation)",
+          "icon_path": "Image/PassiveSkill/041/15/1/IcPassiveSkill_041_15_1",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [
+            {
+              "system_effect_type": 21,
+              "normal_card_type": 5,
+              "base_effect_value": 3,
+              "level_add_effect_value": 0,
+              "effect_value": 3,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000
+            }
+          ],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 4/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000132,
+              "category_name": "GageUP",
+              "sub_category_label": "Skill Point UP",
+              "effect_family": "system"
+            }
+          ]
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "JauneNamedPirate_passive_33",
+          "kind": "passive",
+          "name": "Troop - Skill UP",
+          "description_max_level": "When your troop contains 3 or more battle characters, increases skill points by 5 every 2 turns (available in support formation)",
+          "icon_path": "Image/PassiveSkill/041/15/2/IcPassiveSkill_041_15_2",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [
+            {
+              "system_effect_type": 21,
+              "normal_card_type": 5,
+              "base_effect_value": 5,
+              "level_add_effect_value": 0,
+              "effect_value": 5,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000
+            }
+          ],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 5/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000132,
+              "category_name": "GageUP",
+              "sub_category_label": "Skill Point UP",
+              "effect_family": "system"
+            }
+          ]
+        }
+      ],
+      "ex_abilities": [
+        {
+          "name": "Individual Mercy",
+          "description": "Increases own following status when Rimuru Tempest is assigned to a battle slot.",
+          "effects": [
+            "<color=#2BE41D>Increases Aegis Power by 12% </color>"
+          ]
+        },
+        {
+          "name": "Physical Blessing",
+          "description": "Increases other troop members' following status in accordance with the number of physical attack characters assigned to battle slots.",
+          "effects": [
+            "<color=#2BE41D>Increases HP by 102</color>",
+            "<color=#2BE41D>Increases ATK by 50</color>",
+            "<color=#2BE41D>Increases DEF by 28</color>"
+          ]
+        }
+      ],
+      "release_date": "2026/12/10",
+      "facilities": [
+        "Ocean Supply Corps Base +30%",
+        "Armory +10%"
+      ]
+    },
+    {
       "master_pc_id": 250001,
       "name": "Orc Disaster",
       "affiliation_name": "Starved",
@@ -188204,9 +188706,39 @@
           "skill_level_group_id": 3005,
           "skill_filter_groups": [
             {
+              "master_skill_filter_group_id": 21500000000006,
+              "category_name": "DamageUP",
+              "sub_category_label": "Fire ATK UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000007,
+              "category_name": "DamageUP",
+              "sub_category_label": "Water ATK UP"
+            },
+            {
               "master_skill_filter_group_id": 21500000000008,
               "category_name": "DamageUP",
               "sub_category_label": "Wind ATK UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000009,
+              "category_name": "DamageUP",
+              "sub_category_label": "Space ATK UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000010,
+              "category_name": "DamageUP",
+              "sub_category_label": "Earth ATK UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000011,
+              "category_name": "DamageUP",
+              "sub_category_label": "Light ATK UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000012,
+              "category_name": "DamageUP",
+              "sub_category_label": "Dark ATK UP"
             },
             {
               "master_skill_filter_group_id": 21500000000096,
@@ -195432,10 +195964,10 @@
     }
   },
   "meta": {
-    "character_count": 465,
-    "base_dir": "/tmp/wiki_gl_9cqlm6ja",
+    "character_count": 466,
+    "base_dir": "/tmp/wiki_gl_0osw_7uf",
     "text_asset_dirs": [
-      "/tmp/wiki_gl_9cqlm6ja/TextAsset"
+      "/tmp/wiki_gl_0osw_7uf/TextAsset"
     ],
     "asset_bundle_dir": null,
     "dump_cs_path": "/home/runner/work/gameless-wiki-update/gameless-wiki-update/dump.cs"
