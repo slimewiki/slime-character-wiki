@@ -154356,6 +154356,893 @@
       ]
     },
     {
+      "master_pc_id": 160714,
+      "name": "Alpha",
+      "affiliation_name": "First Member of the Seven Shadows",
+      "rarity": 6,
+      "element": "EnhancedDark",
+      "attack_type": "Physical",
+      "weapon_type": "Sword",
+      "tactics_type": "Charge",
+      "master_strategy_type_group_label": "Charge",
+      "master_character_tactics_type": "ExtremeAttack",
+      "master_pc_level_group_id": 1612,
+      "master_statusboard_id": 1700001612,
+      "master_enhanced_statusboard_id": 190000200000081,
+      "character_role": "Attacker",
+      "ultimate_type": "Support",
+      "stats": {
+        "hp": 1140,
+        "attack": 670,
+        "defense": 540,
+        "existence": 2350
+      },
+      "images": {
+        "icon": "Image/Character/PC/AlphaDefault/7/AlphaDefault_7_CharaPartyM",
+        "full": "Image/Character/PC/AlphaDefault/7/AlphaDefault_7_CharaInfo"
+      },
+      "forces": [
+        {
+          "label": "event_25",
+          "name": "Eminence in Shadow",
+          "group": "event",
+          "icon_path": "Image/IcCategory/event/category_140000000000057"
+        },
+        {
+          "label": "ablity_3",
+          "name": "Stern of Spirit",
+          "group": "ability",
+          "icon_path": "Image/IcCategory/ability/category_140000000000020"
+        },
+        {
+          "label": "ablity_2",
+          "name": "Commander",
+          "group": "ability",
+          "icon_path": "Image/IcCategory/ability/category_140000000000019"
+        },
+        {
+          "label": "ablity_7",
+          "name": "Wholehearted Devotion",
+          "group": "ability",
+          "icon_path": "Image/IcCategory/ability/category_140000000000024"
+        },
+        {
+          "label": "event_7",
+          "name": "Fount of Wisdom",
+          "group": "event",
+          "icon_path": "Image/IcCategory/event/category_140000000000037"
+        }
+      ],
+      "skills": [
+        {
+          "slot": "special_skill",
+          "label": "AlphaDefault_special_22",
+          "kind": "special",
+          "name": "Edge of Shadow",
+          "description_max_level": "Unleashes a single-target dark physical attack for <color=#2BE41D>270%</color> normal damage\nIncreases weakness strike of <color=#FFFF00>Eminence in Shadow</color> and <color=#FFFF00>Fount of Wisdom</color> Force characters including rearguard until the end of battle by <color=#2BE41D>115</color> + <color=#2BE41D>10%</color> (Unlimited)\nUse 200% of secret skill gauge to change to Ultimate Soul of Combos: Weakness Strike effect amount x2; Additional Effect: Increases pierce power by <color=#2BE41D>8%</color>",
+          "icon_path": "Image/Character/PC/AlphaDefault/7/AlphaDefault_7_CharaCard",
+          "cost": null,
+          "battle_attack_effects": [
+            {
+              "target_type": 0,
+              "attack_type": "Physical",
+              "element_type": "EnhancedDark",
+              "attack_calc_type": 0,
+              "attack_base_type": 0,
+              "attack_base_value": 0,
+              "base_effect_value": 27000,
+              "level_add_effect_value": 0,
+              "effect_value": 27000
+            }
+          ],
+          "battle_buff_effects": [
+            {
+              "target_type": 4,
+              "parameter_type": 1400,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 6000,
+              "level_add_effect_value": 5500,
+              "effect_value": 11500
+            },
+            {
+              "target_type": 4,
+              "parameter_type": 1400,
+              "value_type": 7,
+              "buff_type": 1,
+              "base_effect_value": 1000,
+              "level_add_effect_value": 0,
+              "effect_value": 1000
+            },
+            {
+              "target_type": 4,
+              "parameter_type": 305,
+              "value_type": 6,
+              "buff_type": 1,
+              "base_effect_value": 800,
+              "level_add_effect_value": 0,
+              "effect_value": 800
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": 7004,
+          "special_skill_type": "Support",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000021,
+              "category_name": "DamageUP",
+              "sub_category_label": "Pierce Power UP",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "FriendSideAllWithDeck",
+              "target_team": "ally",
+              "target_scope": "all"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000029,
+              "category_name": "DamageUP",
+              "sub_category_label": "Weakness Strike UP",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "FriendSideAllWithDeck",
+              "target_team": "ally",
+              "target_scope": "all"
+            }
+          ]
+        },
+        {
+          "slot": "active_skill_1",
+          "label": "AlphaDefault_buff_23",
+          "kind": "buff",
+          "name": "Alpha's Command",
+          "description_max_level": "Applies Overcharge to <color=#FFFF00>Eminence in Shadow</color> Force and dark characters\n-Charges All Attribute ATK UP effect based on the amount the secret skill gauge exceeds the maximum value when attacking (Max 100% Charge in 1 turn)\n-Selecting and activating Soul of Combos consumes Overcharge, and activates charged effect: Own All Attribute ATK UP (Turns: 1)",
+          "icon_path": "Image/Skill/031/86/{1}/IcSkill_031_86_{1}_{0}",
+          "cost": 135,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [
+            {
+              "condition_effect_type": 89,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000,
+              "base_value1": 10000,
+              "base_value2": 10000,
+              "base_value3": 10000,
+              "level_add_value": 0,
+              "effect_value": 10000
+            }
+          ],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": 67,
+          "skill_change_type": "Body and Spirit Changing",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000310,
+              "category_name": "ConditionChange",
+              "sub_category_label": "Overcharge",
+              "effect_family": "condition",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "FriendSideAll",
+              "target_team": "ally",
+              "target_scope": "all"
+            }
+          ]
+        },
+        {
+          "slot": "active_skill_2",
+          "label": "AlphaDefault_buff_24",
+          "kind": "buff",
+          "name": "Glacial Blade",
+          "description_max_level": "Converts all Soul of Combos of attack characters to Soul of Secrets, and increases weakness strike of <color=#FFFF00>Eminence in Shadow</color> and <color=#FFFF00>Fount of Wisdom</color> Force characters including rearguard until the end of battle by <color=#2BE41D>30%</color> for each converted soul (Unlimited)\nCombo Addition: Soul of Secrets + <color=#2BE41D>2</color> (Turns: 1; Combo Limit: 6)",
+          "icon_path": "L10NAssets/En/Image/Skill/043/79/{1}/IcSkill_043_79_{1}_{0}",
+          "cost": 25,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [],
+          "battle_card_effects": [
+            {
+              "card_target_type": 2,
+              "card_effect_type": 18,
+              "base_effect_value": 2,
+              "level_add_effect_value": 0,
+              "effect_value": 2,
+              "base_effect_max_value": 2,
+              "level_add_effect_max_value": 0,
+              "effect_max_value": 2
+            }
+          ],
+          "battle_system_effects": [
+            {
+              "system_effect_type": 41,
+              "normal_card_type": 1,
+              "base_effect_value": 6,
+              "level_add_effect_value": 0,
+              "effect_value": 6,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000
+            }
+          ],
+          "skill_level_group_id": 67,
+          "skill_change_type": "Magic Changing",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000149,
+              "category_name": "BuffChangeAct",
+              "sub_category_label": "Combos → Secrets",
+              "effect_family": "system",
+              "raw_effect_polarity": "utility",
+              "change_source_label": "Combos",
+              "change_target_label": "Secrets"
+            }
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "slot": "arousal_trait",
+          "label": "AlphaDefault_debuff_50",
+          "kind": "debuff",
+          "name": "Switch - Skill Seal Initial Conditions",
+          "description_max_level": "When you switch this character to the vanguard and activate souls, all enemies' magic-changing battle skills are sealed (Turns: 1; Uses by this character per battle: 1)",
+          "icon_path": "L10NAssets/En/Image/ArenaPassiveSkill/031/29/1/IcArenaPassiveSkill_031_29_1",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [
+            {
+              "condition_effect_type": 24,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000,
+              "base_value1": 1000,
+              "base_value2": 1000,
+              "base_value3": 1000,
+              "level_add_value": 0,
+              "effect_value": 1000
+            }
+          ],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Initial Conditions"
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "AlphaDefault_passive_30",
+          "kind": "passive",
+          "name": "Troop - Protection UP",
+          "description_max_level": "When your troop contains 3 or more battle characters, increases protection gauge by 5 every 2 turns (available in support formation)",
+          "icon_path": "Image/PassiveSkill/041/14/1/IcPassiveSkill_041_14_1",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [
+            {
+              "system_effect_type": 24,
+              "normal_card_type": 5,
+              "base_effect_value": 5,
+              "level_add_effect_value": 0,
+              "effect_value": 5,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000
+            }
+          ],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 1/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000134,
+              "category_name": "GageUP",
+              "sub_category_label": "Protection Gauge UP",
+              "effect_family": "system"
+            }
+          ]
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "AlphaDefault_debuff_51",
+          "kind": "debuff",
+          "name": "Switch - Skill Seal",
+          "description_max_level": "When you switch this character to the vanguard and activate souls, all enemies' magic-changing battle skills are sealed (Turns: 1; Uses by this character per battle: 2)",
+          "icon_path": "L10NAssets/En/Image/ArenaPassiveSkill/031/29/2/IcArenaPassiveSkill_031_29_2",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [
+            {
+              "condition_effect_type": 24,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000,
+              "base_value1": 1000,
+              "base_value2": 1000,
+              "base_value3": 1000,
+              "level_add_value": 0,
+              "effect_value": 1000
+            }
+          ],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 2/5"
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "AlphaDefault_passive_31",
+          "kind": "passive",
+          "name": "Troop - Protection UP",
+          "description_max_level": "When your troop contains 3 or more battle characters, increases protection gauge by 7 every 2 turns (available in support formation)",
+          "icon_path": "Image/PassiveSkill/041/14/2/IcPassiveSkill_041_14_2",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [
+            {
+              "system_effect_type": 24,
+              "normal_card_type": 5,
+              "base_effect_value": 7,
+              "level_add_effect_value": 0,
+              "effect_value": 7,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000
+            }
+          ],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 3/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000134,
+              "category_name": "GageUP",
+              "sub_category_label": "Protection Gauge UP",
+              "effect_family": "system"
+            }
+          ]
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "AlphaDefault_passive_32",
+          "kind": "passive",
+          "name": "Soul Combo - Pierce Power UP",
+          "description_max_level": "When you unleash a 6 combo attack with Soul of Secrets, increases all allies' pierce power by 8% for the next turn (available in support formation)",
+          "icon_path": "Image/PassiveSkill/021/02/1/IcPassiveSkill_021_02_1",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 3,
+              "parameter_type": 305,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 800,
+              "level_add_effect_value": 0,
+              "effect_value": 800
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 4/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000021,
+              "category_name": "DamageUP",
+              "sub_category_label": "Pierce Power UP",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "FriendSideAll",
+              "target_team": "ally",
+              "target_scope": "all"
+            }
+          ]
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "AlphaDefault_passive_33",
+          "kind": "passive",
+          "name": "Soul Combo - Pierce Power UP",
+          "description_max_level": "When you unleash a 6 combo attack with Soul of Secrets, increases all allies' pierce power by 12% for the next turn (available in support formation)",
+          "icon_path": "Image/PassiveSkill/021/02/2/IcPassiveSkill_021_02_2",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 3,
+              "parameter_type": 305,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 1200,
+              "level_add_effect_value": 0,
+              "effect_value": 1200
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 5/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000021,
+              "category_name": "DamageUP",
+              "sub_category_label": "Pierce Power UP",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "FriendSideAll",
+              "target_team": "ally",
+              "target_scope": "all"
+            }
+          ]
+        }
+      ],
+      "ex_abilities": [
+        {
+          "name": "Individual Mercy",
+          "description": "Increases own following status when Shion is assigned to a battle slot.",
+          "effects": [
+            "<color=#2BE41D>Increases pierce power by 12%</color>"
+          ]
+        },
+        {
+          "name": "Physical Blessing",
+          "description": "Increases other troop members' following status in accordance with the number of physical attack characters assigned to battle slots.",
+          "effects": [
+            "<color=#2BE41D>Increases HP by 102</color>",
+            "<color=#2BE41D>Increases ATK by 50</color>",
+            "<color=#2BE41D>Increases DEF by 28</color>"
+          ]
+        }
+      ],
+      "release_date": "2026/12/18",
+      "facilities": [
+        "Armory +30%",
+        "Tableware Store +10%"
+      ]
+    },
+    {
+      "master_pc_id": 160715,
+      "name": "Shion",
+      "affiliation_name": "Covert Secretary",
+      "rarity": 5,
+      "element": "EnhancedEarth",
+      "attack_type": "Physical",
+      "weapon_type": "Sword",
+      "tactics_type": "Charge",
+      "master_strategy_type_group_label": "Charge",
+      "master_character_tactics_type": "ExtremeAverage",
+      "master_pc_level_group_id": 1621,
+      "master_statusboard_id": 1700001621,
+      "master_enhanced_statusboard_id": 190000200000091,
+      "character_role": "Attacker",
+      "ultimate_type": "Attack",
+      "stats": {
+        "hp": 932,
+        "attack": 623,
+        "defense": 421,
+        "existence": 1976
+      },
+      "images": {
+        "icon": "Image/Character/PC/ShionAlpha/7/ShionAlpha_7_CharaPartyM",
+        "full": "Image/Character/PC/ShionAlpha/7/ShionAlpha_7_CharaInfo"
+      },
+      "forces": [
+        {
+          "label": "event_25",
+          "name": "Eminence in Shadow",
+          "group": "event",
+          "icon_path": "Image/IcCategory/event/category_140000000000057"
+        },
+        {
+          "label": "ablity_3",
+          "name": "Stern of Spirit",
+          "group": "ability",
+          "icon_path": "Image/IcCategory/ability/category_140000000000020"
+        },
+        {
+          "label": "event_12",
+          "name": "Flashback Beatdown Emissary",
+          "group": "event",
+          "icon_path": "Image/IcCategory/event/category_140000000000044"
+        }
+      ],
+      "skills": [
+        {
+          "slot": "special_skill",
+          "label": "ShionAlpha_special_22",
+          "kind": "special",
+          "name": "Hidden Edge",
+          "description_max_level": "Unleashes an all-target earth physical attack for <color=#2BE41D>340%</color> normal damage\n\nUse 200% of secret skill gauge to change to EX Soul of Combos: Damage x2",
+          "icon_path": "Image/Character/PC/ShionAlpha/7/ShionAlpha_7_CharaCard",
+          "cost": null,
+          "battle_attack_effects": [
+            {
+              "target_type": 1,
+              "attack_type": "Physical",
+              "element_type": "EnhancedEarth",
+              "attack_calc_type": 0,
+              "attack_base_type": 0,
+              "attack_base_value": 0,
+              "base_effect_value": 27000,
+              "level_add_effect_value": 7000,
+              "effect_value": 34000
+            }
+          ],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": 5010,
+          "special_skill_type": "Attack"
+        },
+        {
+          "slot": "active_skill_1",
+          "label": "ShionAlpha_buff_23",
+          "kind": "buff",
+          "name": "Hidden Shadow Might",
+          "description_max_level": "Changes <color=#FFFF00>Eminence in Shadow</color> and <color=#FFFF00>Stern of Spirit</color> Force characters' soul x<color=#2BE41D>3</color> into Soul of Secrets\nIncreases own ATK until the end of battle by <color=#2BE41D>20%</color> (Unlimited)\nAwakened Skill: Adds the following effects after 6 turns from the start of battle\n-Applies Dark attribute to own attacks (Turns: 1)\n-Increases own super pierce rate / all allies' pierce rate by <color=#2BE41D>100%</color> (Turns: 1)",
+          "icon_path": "L10NAssets/En/Image/Skill/042/14/{1}/IcSkill_042_14_{1}_{0}",
+          "cost": 25,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 5,
+              "parameter_type": 1,
+              "value_type": 0,
+              "buff_type": 1,
+              "base_effect_value": 1000,
+              "level_add_effect_value": 1000,
+              "effect_value": 2000
+            },
+            {
+              "target_type": 5,
+              "parameter_type": 1606,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 0,
+              "level_add_effect_value": 0,
+              "effect_value": 0
+            },
+            {
+              "target_type": 3,
+              "parameter_type": 101,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 0,
+              "level_add_effect_value": 0,
+              "effect_value": 0
+            },
+            {
+              "target_type": 5,
+              "parameter_type": 1808,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 0,
+              "level_add_effect_value": 0,
+              "effect_value": 0
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [
+            {
+              "system_effect_type": 3,
+              "normal_card_type": 1,
+              "base_effect_value": 3,
+              "level_add_effect_value": 0,
+              "effect_value": 3,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000
+            }
+          ],
+          "skill_level_group_id": 25,
+          "skill_change_type": "Magic Changing",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000001,
+              "category_name": "DamageUP",
+              "sub_category_label": "ATK UP",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "Self",
+              "target_team": "self",
+              "target_scope": "self"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000026,
+              "category_name": "DamageUP",
+              "sub_category_label": "Pierce Rate UP",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "FriendSideAll",
+              "target_team": "ally",
+              "target_scope": "all"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000145,
+              "category_name": "BuffChangeAct",
+              "sub_category_label": "All → Secrets",
+              "effect_family": "system",
+              "raw_effect_polarity": "utility",
+              "change_source_label": "All",
+              "change_target_label": "Secrets"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000265,
+              "category_name": "DamageUP",
+              "sub_category_label": "Apply Attribute",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "Self",
+              "target_team": "self",
+              "target_scope": "self"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000289,
+              "category_name": "DamageUP",
+              "sub_category_label": "Super Pierce Rate UP",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "Self",
+              "target_team": "self",
+              "target_scope": "self"
+            }
+          ]
+        },
+        {
+          "slot": "active_skill_2",
+          "label": "ShionAlpha_buff_24",
+          "kind": "buff",
+          "name": "Purple Shadowcraft",
+          "description_max_level": "Increases all Soul of Secrets gauges' increase by <color=#2BE41D>70%</color> (Turns: 2)\nIncreases all souls' protection gauge increase by <color=#2BE41D>30%</color> (Turns: 2)",
+          "icon_path": "L10NAssets/En/Image/Skill/041/09/{1}/IcSkill_041_09_{1}_{0}",
+          "cost": 30,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [],
+          "battle_card_effects": [
+            {
+              "card_target_type": 2,
+              "card_effect_type": 1,
+              "base_effect_value": 6000,
+              "level_add_effect_value": 1000,
+              "effect_value": 7000,
+              "base_effect_max_value": 6000,
+              "level_add_effect_max_value": 0,
+              "effect_max_value": 6000
+            },
+            {
+              "card_target_type": 3,
+              "card_effect_type": 5,
+              "base_effect_value": 3000,
+              "level_add_effect_value": 0,
+              "effect_value": 3000,
+              "base_effect_max_value": 3000,
+              "level_add_effect_max_value": 0,
+              "effect_max_value": 3000
+            }
+          ],
+          "battle_system_effects": [],
+          "skill_level_group_id": 35,
+          "skill_change_type": "Magic Changing",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000091,
+              "category_name": "GageUP",
+              "sub_category_label": "[Secrets] All Gauges Increase UP",
+              "effect_family": "card",
+              "raw_effect_polarity": "buff"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000096,
+              "category_name": "GageUP",
+              "sub_category_label": "[All] Protection Gauge Increase UP",
+              "effect_family": "card",
+              "raw_effect_polarity": "buff"
+            }
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "slot": "arousal_trait",
+          "label": "ShionAlpha_debuff_50",
+          "kind": "debuff",
+          "name": "Soul Combo - Protection DOWN Initial Conditions",
+          "description_max_level": "When you unleash a 2 combo, all of the enemy's Soul of Divine Protection gauge increases are decreased by 5% (Turns: 1; Uses by this character per battle: 1)",
+          "icon_path": "L10NAssets/En/Image/ArenaPassiveSkill/041/12/1/IcArenaPassiveSkill_041_12_1",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [],
+          "battle_card_effects": [
+            {
+              "card_target_type": 1,
+              "card_effect_type": 1,
+              "base_effect_value": -500,
+              "level_add_effect_value": 0,
+              "effect_value": -500,
+              "base_effect_max_value": 99999,
+              "level_add_effect_max_value": 0,
+              "effect_max_value": 99999
+            }
+          ],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Initial Conditions",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000090,
+              "category_name": "GageUP",
+              "sub_category_label": "[Divine Protection] All Gauges Increase UP",
+              "effect_family": "card",
+              "raw_effect_polarity": "buff"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000103,
+              "category_name": "GageDown",
+              "sub_category_label": "[Divine Protection] All Gauges Increase DOWN",
+              "effect_family": "card",
+              "raw_effect_polarity": "debuff"
+            }
+          ]
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "ShionAlpha_passive_30",
+          "kind": "passive",
+          "name": "HP - Pierce Power UP",
+          "description_max_level": "When you have 50% or more HP, increases own pierce power by 7% at start of turn (available in support formation)",
+          "icon_path": "Image/PassiveSkill/021/02/1/IcPassiveSkill_021_02_1",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 5,
+              "parameter_type": 305,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 700,
+              "level_add_effect_value": 0,
+              "effect_value": 700
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 1/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000021,
+              "category_name": "DamageUP",
+              "sub_category_label": "Pierce Power UP",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "Self",
+              "target_team": "self",
+              "target_scope": "self"
+            }
+          ]
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "ShionAlpha_debuff_51",
+          "kind": "debuff",
+          "name": "Soul Combo - Protection DOWN",
+          "description_max_level": "When you unleash a 2 combo, all of the enemy's Soul of Divine Protection gauge increases are decreased by 10% (Turns: 1; Uses by this character per battle: 1)",
+          "icon_path": "L10NAssets/En/Image/ArenaPassiveSkill/041/12/2/IcArenaPassiveSkill_041_12_2",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [],
+          "battle_condition_effects": [],
+          "battle_card_effects": [
+            {
+              "card_target_type": 1,
+              "card_effect_type": 1,
+              "base_effect_value": -1000,
+              "level_add_effect_value": 0,
+              "effect_value": -1000,
+              "base_effect_max_value": 99999,
+              "level_add_effect_max_value": 0,
+              "effect_max_value": 99999
+            }
+          ],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 2/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000090,
+              "category_name": "GageUP",
+              "sub_category_label": "[Divine Protection] All Gauges Increase UP",
+              "effect_family": "card",
+              "raw_effect_polarity": "buff"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000103,
+              "category_name": "GageDown",
+              "sub_category_label": "[Divine Protection] All Gauges Increase DOWN",
+              "effect_family": "card",
+              "raw_effect_polarity": "debuff"
+            }
+          ]
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "ShionAlpha_passive_31",
+          "kind": "passive",
+          "name": "HP - Pierce Power UP",
+          "description_max_level": "When you have 50% or more HP, increases own pierce power by 10% at start of turn (available in support formation)",
+          "icon_path": "Image/PassiveSkill/021/02/2/IcPassiveSkill_021_02_2",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 5,
+              "parameter_type": 305,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 1000,
+              "level_add_effect_value": 0,
+              "effect_value": 1000
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 3/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000021,
+              "category_name": "DamageUP",
+              "sub_category_label": "Pierce Power UP",
+              "effect_family": "buff",
+              "raw_effect_polarity": "buff",
+              "target_type_name": "Self",
+              "target_team": "self",
+              "target_scope": "self"
+            }
+          ]
+        }
+      ],
+      "ex_abilities": [
+        {
+          "name": "Individual Mercy",
+          "description": "Increases own following status when Rimuru Tempest is assigned to a battle slot.",
+          "effects": [
+            "<color=#2BE41D>Increases guard power by 16%</color>"
+          ]
+        },
+        {
+          "name": "Physical Blessing",
+          "description": "Increases other troop members' following status in accordance with the number of physical attack characters assigned to battle slots.",
+          "effects": [
+            "<color=#2BE41D>Increases HP by 136</color>",
+            "<color=#2BE41D>Increases ATK by 39</color>",
+            "<color=#2BE41D>Increases DEF by 39</color>"
+          ]
+        }
+      ],
+      "release_date": "2026/12/18",
+      "facilities": [
+        "Tavern +30%",
+        "Juice Stand +10%"
+      ]
+    },
+    {
       "master_pc_id": 250001,
       "name": "Orc Disaster",
       "affiliation_name": "Starved",
@@ -195449,6 +196336,728 @@
         "Fire Magic Device +200%",
         "Symbol of Protection +100%"
       ]
+    },
+    {
+      "master_pc_id": 260712,
+      "name": "Beta",
+      "affiliation_name": "Second Member of the Seven Shadows",
+      "rarity": 6,
+      "element": "SpecialEffectElementEnhancedHoly",
+      "master_character_tactics_type": "ExtremeAttack",
+      "master_pc_level_group_id": 2612,
+      "master_statusboard_id": 1700002612,
+      "master_enhanced_statusboard_id": null,
+      "master_leader_skill_element_type_2": "Physics",
+      "master_leader_skill_level_group_id": 8001,
+      "master_assist_leader_skill_level_group_id": 8002,
+      "attack_type": null,
+      "weapon_type": null,
+      "tactics_type": "Charge",
+      "character_role": "Supporter",
+      "ultimate_type": null,
+      "stats": {
+        "hp": 412,
+        "attack": 311,
+        "defense": 177,
+        "existence": 900
+      },
+      "images": {
+        "icon": "Image/Character/Bless/BetaDefault/7/BetaDefault_7_BlessPartyM",
+        "full": "Image/Character/Bless/BetaDefault/7/BetaDefault_7_BlessInfo"
+      },
+      "forces": [],
+      "skills": [
+        {
+          "slot": "leader_skill",
+          "label": "BetaDefault_bless_01",
+          "kind": "bless",
+          "name": "Crystallized Fantasies",
+          "description_max_level": "Increases damage done by <color=#FFFF00>Eminence in Shadow</color> and <color=#FFFF00>Fount of Wisdom</color> Force characters to light attribute enemies by <color=#2BE41D>175%</color>; increases physical characters' HP, ATK, and DEF by <color=#2BE41D>25%</color>\nAt the beginning of each turn from turn 2 onward, increases skill cost limit until the end of battle by <color=#2BE41D>50</color> (Max: 999)\nDivine Awakening: From turn 6 onward, sets the Skill Cost Limit UP effect amount to <color=#2BE41D>150</color>",
+          "icon_path": "Image/Skill/072/09/{1}/IcSkill_072_09_{1}_{0}",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 4,
+              "parameter_type": 1305,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 8000,
+              "level_add_effect_value": 9500,
+              "effect_value": 17500
+            },
+            {
+              "target_type": 4,
+              "parameter_type": 1812,
+              "value_type": 0,
+              "buff_type": 1,
+              "base_effect_value": 2500,
+              "level_add_effect_value": 0,
+              "effect_value": 2500
+            },
+            {
+              "target_type": 4,
+              "parameter_type": 1,
+              "value_type": 0,
+              "buff_type": 1,
+              "base_effect_value": 2500,
+              "level_add_effect_value": 0,
+              "effect_value": 2500
+            },
+            {
+              "target_type": 4,
+              "parameter_type": 2,
+              "value_type": 0,
+              "buff_type": 1,
+              "base_effect_value": 2500,
+              "level_add_effect_value": 0,
+              "effect_value": 2500
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [
+            {
+              "system_effect_type": 22,
+              "normal_card_type": 5,
+              "base_effect_value": 50,
+              "level_add_effect_value": 0,
+              "effect_value": 50,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000
+            }
+          ],
+          "skill_level_group_id": 8001,
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000001,
+              "category_name": "DamageUP",
+              "sub_category_label": "ATK UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000018,
+              "category_name": "DamageUP",
+              "sub_category_label": "Damage to Light UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000048,
+              "category_name": "DamageDown",
+              "sub_category_label": "DEF UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000133,
+              "category_name": "GageUP",
+              "sub_category_label": "Skill Cost Limit UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000162,
+              "category_name": "Special",
+              "sub_category_label": "Max HP UP"
+            }
+          ]
+        },
+        {
+          "slot": "bless_skill",
+          "label": "BetaDefault_bless_02",
+          "kind": "bless",
+          "name": "You Can Do It, Master Shadow!!!",
+          "description_max_level": "Changes all souls into Soul of Secrets, then changes Soul of Secrets x<color=#2BE41D>2</color> into Soul of Unity\nIncreases Soul of Secrets' skill point increase until the end of battle by <color=#2BE41D>100%</color> (Max: 700%)\nDecreases all targets' earth+ and dark+ damage resistance by <color=#2BE41D>-140%</color> (Turns: 1)\nIncreases all souls' secret skill gauge increase for attack characters by <color=#2BE41D>200%</color> (Turns: 1)\nAwakened Skill: Increases physical attack damage for all allies including rearguard by <color=#2BE41D>200%</color> after 6 turns from the start of battle (Turns: 1)",
+          "icon_path": "L10NAssets/En/Image/Skill/042/09/{1}/IcSkill_042_09_{1}_{0}",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 1,
+              "parameter_type": 1526,
+              "value_type": 1,
+              "buff_type": 2,
+              "base_effect_value": -13000,
+              "level_add_effect_value": -1000,
+              "effect_value": -14000
+            },
+            {
+              "target_type": 1,
+              "parameter_type": 1528,
+              "value_type": 1,
+              "buff_type": 2,
+              "base_effect_value": -13000,
+              "level_add_effect_value": -1000,
+              "effect_value": -14000
+            },
+            {
+              "target_type": 4,
+              "parameter_type": 500,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 0,
+              "level_add_effect_value": 0,
+              "effect_value": 0
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [
+            {
+              "card_target_type": 2,
+              "card_effect_type": 4,
+              "base_effect_value": 10000,
+              "level_add_effect_value": 0,
+              "effect_value": 10000,
+              "base_effect_max_value": 70000,
+              "level_add_effect_max_value": 0,
+              "effect_max_value": 70000
+            },
+            {
+              "card_target_type": 3,
+              "card_effect_type": 6,
+              "base_effect_value": 20000,
+              "level_add_effect_value": 0,
+              "effect_value": 20000,
+              "base_effect_max_value": 20000,
+              "level_add_effect_max_value": 0,
+              "effect_max_value": 20000
+            }
+          ],
+          "battle_system_effects": [
+            {
+              "system_effect_type": 3,
+              "normal_card_type": 1,
+              "base_effect_value": 6,
+              "level_add_effect_value": 0,
+              "effect_value": 6,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000
+            },
+            {
+              "system_effect_type": 2,
+              "normal_card_type": 6,
+              "base_effect_value": 2,
+              "level_add_effect_value": 0,
+              "effect_value": 2,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000
+            }
+          ],
+          "skill_level_group_id": 3024,
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000095,
+              "category_name": "GageUP",
+              "sub_category_label": "[Secrets] Skill Point Increase UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000108,
+              "category_name": "GageUP",
+              "sub_category_label": "[All] Secret Skill Gauge Increase UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000145,
+              "category_name": "BuffChangeAct",
+              "sub_category_label": "All → Secrets"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000152,
+              "category_name": "BuffChangeAct",
+              "sub_category_label": "Secrets → Unity"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000174,
+              "category_name": "DamageUP",
+              "sub_category_label": "Physical Attack Damage UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000209,
+              "category_name": "DamageUP",
+              "sub_category_label": "Earth+<br>Damage Resistance DOWN"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000211,
+              "category_name": "DamageUP",
+              "sub_category_label": "Dark+<br>Damage Resistance DOWN"
+            }
+          ]
+        },
+        {
+          "slot": "assist_leader_skill",
+          "label": "BetaDefault_bless_03",
+          "kind": "bless",
+          "name": "Crystallized Fantasies (Support)",
+          "description_max_level": "Increases charge-type physical characters' ATK by <color=#2BE41D>25%</color>; increases DEF by <color=#2BE41D>5%</color>",
+          "icon_path": "Image/Skill/001/01/{1}/IcSkill_001_01_{1}_{0}",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 4,
+              "parameter_type": 1,
+              "value_type": 0,
+              "buff_type": 1,
+              "base_effect_value": 300,
+              "level_add_effect_value": 2200,
+              "effect_value": 2500
+            },
+            {
+              "target_type": 4,
+              "parameter_type": 2,
+              "value_type": 0,
+              "buff_type": 1,
+              "base_effect_value": 500,
+              "level_add_effect_value": 0,
+              "effect_value": 500
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": 8002,
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000001,
+              "category_name": "DamageUP",
+              "sub_category_label": "ATK UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000048,
+              "category_name": "DamageDown",
+              "sub_category_label": "DEF UP"
+            }
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "slot": "arousal_trait",
+          "label": "BetaDefault_buff_17",
+          "kind": "buff",
+          "name": "Charge - Concentrate Initial Conditions",
+          "description_max_level": "When you use souls while 1 or more enemy characters have a secret skill gauge with 100% or more filled, the single-target attack damage resistance of all allies is increased by 30% (Turns: 1; Uses by this character per battle: 1)",
+          "icon_path": "Image/ArenaPassiveSkill/013/03/1/IcArenaPassiveSkill_013_03_1",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 3,
+              "parameter_type": 602,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 3000,
+              "level_add_effect_value": 0,
+              "effect_value": 3000
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Initial Conditions"
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "BetaDefault_passive_15",
+          "kind": "passive",
+          "name": "HP - P-ATK UP",
+          "description_max_level": "When 3 vanguard have 75% or more HP, increases all allies' P-ATK by 5% at start of turn (available in support formation)",
+          "icon_path": "Image/PassiveSkill/005/02/1/IcPassiveSkill_005_02_1",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 3,
+              "parameter_type": 300,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 500,
+              "level_add_effect_value": 0,
+              "effect_value": 500
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 1/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000003,
+              "category_name": "DamageUP",
+              "sub_category_label": "P-ATK UP"
+            }
+          ]
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "BetaDefault_buff_18",
+          "kind": "buff",
+          "name": "Charge - Concentrate",
+          "description_max_level": "When you use souls while 1 or more enemy characters have a secret skill gauge with 100% or more filled, the single-target attack damage resistance of all allies is increased by 30% (Turns: 1; Uses by this character per battle: 2)",
+          "icon_path": "Image/ArenaPassiveSkill/013/03/2/IcArenaPassiveSkill_013_03_2",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 3,
+              "parameter_type": 602,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 3000,
+              "level_add_effect_value": 0,
+              "effect_value": 3000
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 2/5"
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "BetaDefault_passive_16",
+          "kind": "passive",
+          "name": "HP - P-ATK UP",
+          "description_max_level": "When 3 vanguard have 75% or more HP, increases all allies' P-ATK by 8% at start of turn (available in support formation)",
+          "icon_path": "Image/PassiveSkill/005/02/2/IcPassiveSkill_005_02_2",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 3,
+              "parameter_type": 300,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 800,
+              "level_add_effect_value": 0,
+              "effect_value": 800
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 3/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000003,
+              "category_name": "DamageUP",
+              "sub_category_label": "P-ATK UP"
+            }
+          ]
+        }
+      ],
+      "ex_abilities": [],
+      "release_date": "2026/12/18",
+      "facilities": [
+        "Light Magic Device +200%",
+        "Symbol of Protection +100%"
+      ]
+    },
+    {
+      "master_pc_id": 260713,
+      "name": "Epsilon",
+      "affiliation_name": "Fifth Member of the Seven Shadows",
+      "rarity": 5,
+      "element": "SpecialEffectElementEnhancedHoly",
+      "master_character_tactics_type": "ExtremeAverage",
+      "master_pc_level_group_id": 2621,
+      "master_statusboard_id": 1700002621,
+      "master_enhanced_statusboard_id": null,
+      "master_leader_skill_element_type_2": "None",
+      "master_leader_skill_level_group_id": 6007,
+      "master_assist_leader_skill_level_group_id": 6008,
+      "attack_type": null,
+      "weapon_type": null,
+      "tactics_type": "Charge",
+      "character_role": "Supporter",
+      "ultimate_type": null,
+      "stats": {
+        "hp": 365,
+        "attack": 223,
+        "defense": 126,
+        "existence": 714
+      },
+      "images": {
+        "icon": "Image/Character/Bless/EpsilonForCard/7/EpsilonForCard_7_BlessPartyM",
+        "full": "Image/Character/Bless/EpsilonForCard/7/EpsilonForCard_7_BlessInfo"
+      },
+      "forces": [],
+      "skills": [
+        {
+          "slot": "leader_skill",
+          "label": "EpsilonForCard_bless_01",
+          "kind": "bless",
+          "name": "Arcane Elegance",
+          "description_max_level": "Increases damage done by <color=#FFFF00>Eminence in Shadow</color> and <color=#FFFF00>Wielder of Magic</color> Force characters to light attribute enemies by <color=#2BE41D>80%</color>; increases <color=#FFFF00>Eminence in Shadow</color> and <color=#FFFF00>Wielder of Magic</color> Force characters' ATK by <color=#2BE41D>20%</color>; increases DEF by <color=#2BE41D>10%</color>",
+          "icon_path": "Image/Skill/072/09/{1}/IcSkill_072_09_{1}_{0}",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 4,
+              "parameter_type": 1305,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 4000,
+              "level_add_effect_value": 4000,
+              "effect_value": 8000
+            },
+            {
+              "target_type": 4,
+              "parameter_type": 1,
+              "value_type": 0,
+              "buff_type": 1,
+              "base_effect_value": 2000,
+              "level_add_effect_value": 0,
+              "effect_value": 2000
+            },
+            {
+              "target_type": 4,
+              "parameter_type": 2,
+              "value_type": 0,
+              "buff_type": 1,
+              "base_effect_value": 1000,
+              "level_add_effect_value": 0,
+              "effect_value": 1000
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": 6007,
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000001,
+              "category_name": "DamageUP",
+              "sub_category_label": "ATK UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000018,
+              "category_name": "DamageUP",
+              "sub_category_label": "Damage to Light UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000048,
+              "category_name": "DamageDown",
+              "sub_category_label": "DEF UP"
+            }
+          ]
+        },
+        {
+          "slot": "bless_skill",
+          "label": "EpsilonForCard_bless_02",
+          "kind": "bless",
+          "name": "Heart-Stealing Melody",
+          "description_max_level": "Changes all souls into Soul of Secrets\nIncreases skill cost limit until the end of battle by <color=#2BE41D>40</color> (Max: 999)\nIncreases Soul of Secrets' skill point increase by <color=#2BE41D>400%</color> (Turns: 3)\nIncreases all souls' secret skill gauge increase for Dark and Earth attack characters / physical attack damage by <color=#2BE41D>100%</color> (Turns: 1)",
+          "icon_path": "L10NAssets/En/Image/Skill/042/09/{1}/IcSkill_042_09_{1}_{0}",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 3,
+              "parameter_type": 500,
+              "value_type": 1,
+              "buff_type": 1,
+              "base_effect_value": 10000,
+              "level_add_effect_value": 0,
+              "effect_value": 10000
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [
+            {
+              "card_target_type": 2,
+              "card_effect_type": 4,
+              "base_effect_value": 38000,
+              "level_add_effect_value": 2000,
+              "effect_value": 40000,
+              "base_effect_max_value": 38000,
+              "level_add_effect_max_value": 0,
+              "effect_max_value": 38000
+            },
+            {
+              "card_target_type": 3,
+              "card_effect_type": 6,
+              "base_effect_value": 10000,
+              "level_add_effect_value": 0,
+              "effect_value": 10000,
+              "base_effect_max_value": 10000,
+              "level_add_effect_max_value": 0,
+              "effect_max_value": 10000
+            }
+          ],
+          "battle_system_effects": [
+            {
+              "system_effect_type": 3,
+              "normal_card_type": 1,
+              "base_effect_value": 6,
+              "level_add_effect_value": 0,
+              "effect_value": 6,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000
+            },
+            {
+              "system_effect_type": 22,
+              "normal_card_type": 5,
+              "base_effect_value": 40,
+              "level_add_effect_value": 0,
+              "effect_value": 40,
+              "base_probability": 10000,
+              "level_add_probability": 0,
+              "probability": 10000
+            }
+          ],
+          "skill_level_group_id": 3029,
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000095,
+              "category_name": "GageUP",
+              "sub_category_label": "[Secrets] Skill Point Increase UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000108,
+              "category_name": "GageUP",
+              "sub_category_label": "[All] Secret Skill Gauge Increase UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000133,
+              "category_name": "GageUP",
+              "sub_category_label": "Skill Cost Limit UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000145,
+              "category_name": "BuffChangeAct",
+              "sub_category_label": "All → Secrets"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000174,
+              "category_name": "DamageUP",
+              "sub_category_label": "Physical Attack Damage UP"
+            }
+          ]
+        },
+        {
+          "slot": "assist_leader_skill",
+          "label": "EpsilonForCard_bless_03",
+          "kind": "bless",
+          "name": "Arcane Elegance (Support)",
+          "description_max_level": "Increases <color=#FFFF00>Eminence in Shadow</color> and <color=#FFFF00>Wielder of Magic</color> Force characters' ATK by <color=#2BE41D>12%</color>; increases DEF by <color=#2BE41D>3%</color>",
+          "icon_path": "Image/Skill/001/01/{1}/IcSkill_001_01_{1}_{0}",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 4,
+              "parameter_type": 1,
+              "value_type": 0,
+              "buff_type": 1,
+              "base_effect_value": 100,
+              "level_add_effect_value": 1100,
+              "effect_value": 1200
+            },
+            {
+              "target_type": 4,
+              "parameter_type": 2,
+              "value_type": 0,
+              "buff_type": 1,
+              "base_effect_value": 300,
+              "level_add_effect_value": 0,
+              "effect_value": 300
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": 6008,
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000001,
+              "category_name": "DamageUP",
+              "sub_category_label": "ATK UP"
+            },
+            {
+              "master_skill_filter_group_id": 21500000000048,
+              "category_name": "DamageDown",
+              "sub_category_label": "DEF UP"
+            }
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "slot": "arousal_trait",
+          "label": "EpsilonForCard_passive_15",
+          "kind": "passive",
+          "name": "HP - ATK UP",
+          "description_max_level": "When 3 vanguard have 50% or more HP, increases all allies' ATK by 3% at start of turn (available in support formation)",
+          "icon_path": "Image/PassiveSkill/001/01/1/IcPassiveSkill_001_01_1",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 3,
+              "parameter_type": 1,
+              "value_type": 0,
+              "buff_type": 1,
+              "base_effect_value": 300,
+              "level_add_effect_value": 0,
+              "effect_value": 300
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 1/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000001,
+              "category_name": "DamageUP",
+              "sub_category_label": "ATK UP"
+            }
+          ]
+        },
+        {
+          "slot": "arousal_trait",
+          "label": "EpsilonForCard_passive_16",
+          "kind": "passive",
+          "name": "HP - ATK UP",
+          "description_max_level": "When 3 vanguard have 50% or more HP, increases all allies' ATK by 5% at start of turn (available in support formation)",
+          "icon_path": "Image/PassiveSkill/001/01/2/IcPassiveSkill_001_01_2",
+          "cost": null,
+          "battle_attack_effects": [],
+          "battle_buff_effects": [
+            {
+              "target_type": 3,
+              "parameter_type": 1,
+              "value_type": 0,
+              "buff_type": 1,
+              "base_effect_value": 500,
+              "level_add_effect_value": 0,
+              "effect_value": 500
+            }
+          ],
+          "battle_condition_effects": [],
+          "battle_card_effects": [],
+          "battle_system_effects": [],
+          "skill_level_group_id": null,
+          "unlock": "Awaken 3/5",
+          "skill_filter_groups": [
+            {
+              "master_skill_filter_group_id": 21500000000001,
+              "category_name": "DamageUP",
+              "sub_category_label": "ATK UP"
+            }
+          ]
+        }
+      ],
+      "ex_abilities": [],
+      "release_date": "2026/12/18",
+      "facilities": [
+        "Light Magic Device +200%",
+        "Symbol of Protection +100%"
+      ]
     }
   ],
   "condition_effect_metadata": {
@@ -195961,13 +197570,31 @@
       "is_positive": true,
       "buff_magnification_rate": 0,
       "debuff_magnification_rate": 0
+    },
+    "89": {
+      "condition_effect_type": 89,
+      "is_positive": true,
+      "buff_magnification_rate": 0,
+      "debuff_magnification_rate": 0
+    },
+    "90": {
+      "condition_effect_type": 90,
+      "is_positive": true,
+      "buff_magnification_rate": 0,
+      "debuff_magnification_rate": 0
+    },
+    "91": {
+      "condition_effect_type": 91,
+      "is_positive": true,
+      "buff_magnification_rate": 0,
+      "debuff_magnification_rate": 0
     }
   },
   "meta": {
-    "character_count": 466,
-    "base_dir": "/tmp/wiki_gl_uisb0cp3",
+    "character_count": 470,
+    "base_dir": "/tmp/wiki_gl_f5wczc5s",
     "text_asset_dirs": [
-      "/tmp/wiki_gl_uisb0cp3/TextAsset"
+      "/tmp/wiki_gl_f5wczc5s/TextAsset"
     ],
     "asset_bundle_dir": null,
     "dump_cs_path": "/home/runner/work/gameless-wiki-update/gameless-wiki-update/dump.cs"

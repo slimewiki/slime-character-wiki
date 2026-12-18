@@ -21584,11 +21584,56 @@
           "condition_condition_effect_type_name": "Unknown(86)"
         }
       ]
+    },
+    {
+      "master_skill_filter_group_id": 21500000000310,
+      "category_id": 7,
+      "category_name": "ConditionChange",
+      "sub_category_id": 29,
+      "release_label": "",
+      "label": "Overcharge",
+      "localized": {
+        "localize_id": 21500000000310,
+        "sub_category_label": "Overcharge",
+        "release_label": "202612_lottery_eminence_shadow_part1_start"
+      },
+      "filters": [
+        {
+          "master_skill_filter_id": 21400000000880,
+          "condition_type": 3,
+          "buff_buff_type": 0,
+          "buff_parameter_type": 0,
+          "card_target_type": 0,
+          "card_effect_type": 0,
+          "system_system_effectt_type": 0,
+          "system_normal_card_type": 0,
+          "condition_target_type": 3,
+          "condition_condition_effect_type": 89,
+          "attack_target_type": 0,
+          "attack_master_element_type": "None",
+          "attack_master_attack_type": "Physical",
+          "master_skill_filter_group_id": 21500000000310,
+          "release_label": "202612_lottery_eminence_shadow_part1_start",
+          "plus_minus_type": true,
+          "buff_target_type": 5,
+          "condition_type_name": "ConditionEffect",
+          "condition_target_type_name": "FriendSideAll",
+          "attack_target_type_name": "RivalSideOne",
+          "buff_target_type_name": "Self",
+          "buff_buff_type_name": "None",
+          "buff_parameter_type_name": "Hp",
+          "card_target_type_name": "NormalTechnique",
+          "card_effect_type_name": "BuffAttack",
+          "system_system_effectt_type_name": "ChangeHandCardTypeFromTechnique",
+          "system_normal_card_type_name": "Technique",
+          "condition_condition_effect_type_name": "Unknown(89)"
+        }
+      ]
     }
   ],
   "meta": {
-    "base_dir": "/tmp/wiki_gl_uisb0cp3",
-    "text_asset_dir": "/tmp/wiki_gl_uisb0cp3/TextAsset",
+    "base_dir": "/tmp/wiki_gl_f5wczc5s",
+    "text_asset_dir": "/tmp/wiki_gl_f5wczc5s/TextAsset",
     "dump_cs_path": "/home/runner/work/gameless-wiki-update/gameless-wiki-update/dump.cs"
   }
 }
